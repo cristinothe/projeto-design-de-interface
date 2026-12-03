@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrinho | Pata em casa</title>
+  <meta name="description" content="Revise os mimos que você escolheu para o seu pet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="cart">
+  <header class="site-header scrolled" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="4" cy="8" r="2"/><path d="M7 20.66V18a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2.66a1 1 0 0 1-1.45.9l-1.1-.55a1 1 0 0 0-.9 0l-1.1.55a1 1 0 0 1-1.45-.9z"/></svg>
+        </span>
+        <span class="logo-text">pata em casa</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html#cuidados">Cuidados</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="index.html#mimos">Mimos</a>
+        <a href="index.html#duvidas">Dúvidas</a>
+      </nav>
+      <div class="header-actions">
+        <a href="carrinho.html" class="header-cart" aria-label="Carrinho atual">
+          <span>Carrinho</span>
+          <span class="header-cart-badge" id="header-cart-badge">0</span>
+        </a>
+        <a href="index.html#cuidados" class="btn btn-primary btn-sm">Encontrar cuidado</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-mobile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="index.html#cuidados">Cuidados</a>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#mimos">Mimos</a>
+      <a href="index.html#duvidas">Dúvidas</a>
+      <a href="index.html#cuidados" class="btn btn-primary">Encontrar cuidado</a>
+    </nav>
+  </header>
+
+  <main class="cart-page container">
+    <a href="index.html" class="back-link">← Continuar comprando</a>
+    <h1>Seu carrinho</h1>
+    <p class="cart-note">Ajuste as quantidades ou remova itens antes de finalizar.</p>
+    <div id="cart-content"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo logo-light">
+            <span class="logo-mark bg-lime">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="4" cy="8" r="2"/><path d="M7 20.66V18a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2.66a1 1 0 0 1-1.45.9l-1.1-.55a1 1 0 0 0-.9 0l-1.1.55a1 1 0 0 1-1.45-.9z"/></svg>
+            </span>
+            <span class="logo-text">pata em casa</span>
+          </div>
+          <p class="footer-tag">Cuidado pet pertinho de você. Um mundo de cuidado, sem sair do seu.</p>
+          <a href="index.html#cuidados" class="btn btn-cream">Encontrar cuidado →</a>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h3>Cuidados</h3>
+            <ul>
+              <li><a href="index.html#cuidado-creche">Creche e day care</a></li>
+              <li><a href="index.html#cuidado-passeio">Passeio</a></li>
+              <li><a href="index.html#cuidado-banho">Banho e tosa</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Pata em casa</h3>
+            <ul>
+              <li><a href="index.html#como-funciona">Como funciona</a></li>
+              <li><a href="index.html#mimos">Mimos</a></li>
+              <li><a href="index.html#duvidas">Dúvidas</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Pata em casa. Feito com carinho.</p>
+        <div class="footer-bottom-right">
+          <button class="to-top" id="to-top">↑ Voltar ao topo</button>
+          <span class="social">⌾ @pataemcasa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-socials" aria-label="Redes sociais e atendimento">
+    <a
+      href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20Pata%20em%20casa."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-btn float-whatsapp"
+      aria-label="Falar pelo WhatsApp"
+      title="Falar pelo WhatsApp"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <a
+      href="https://instagram.com/pataemcasa"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-btn float-instagram"
+      aria-label="Visitar Instagram"
+      title="Visitar Instagram"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+    </a>
+    <a
+      href="https://facebook.com/pataemcasa"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-btn float-facebook"
+      aria-label="Visitar Facebook"
+      title="Visitar Facebook"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>
