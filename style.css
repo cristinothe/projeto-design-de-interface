@@ -235,7 +235,7 @@ input:focus-visible {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 247, 240, 0.82);
+  background: #fbf7f0d1;
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: background-color 0.25s ease, border-color 0.25s ease;
@@ -1106,6 +1106,10 @@ input:focus-visible {
 }
 
 .to-top:hover {
+  color: var(--lime);
+}
+
+.social a:hover {
   color: var(--lime);
 }
 
